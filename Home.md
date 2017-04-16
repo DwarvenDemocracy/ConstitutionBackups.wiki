@@ -1,264 +1,258 @@
-We, the nobles, burghers, and clergy of England have in a world of dukes, kings, and emperors, decided that the world would decidedly be saner under the guidance of all rather than the guidance of one. And thus, with our steadfastness of cooperative, conductive and constructive ideals, we do establish this Constitution in order to create a more prestigious nation.
+Dwarven Democracy
 
-ARTICLE I: THE COUNCIL
+The lands of the Multiverse are as vast and glorious as they are treacherous and dangerous, and so the Armok abiding dwarves have decided that it is time that all, instead of one, shall rule the Fort, lest the Tyrants get hungry.
+Strike The Earth! 
+ARTICLE I: The Ministry
+	The ministry is the main political body of the game, they have many in-game duties, they shall be elected by all members of the community and have control over the specific areas they rule over. The ministry will be Divided into multiple areas of work:
 
-SECTION 1: Role of The Council
+Section 1: Objective
 
-The Council is the branch of government which will make laws and be elected to the Ministry, see [Art. II.] It is the body of members. The laws created by The Council may govern anything regarding the Ruler and the nation itself not already laid out in the constitution.
+	The ministers are the de facto executive branch, responsible for protecting the interests and safety of all members of the Fort, members of the ministry are required to attend sessions that will be set up and streamed.
 
-SECTION 2:  Voting
+Section 2: Meet the gang
 
-There are three types of votes that are undertaken by The Council
+The following seven dwarves will exist at the start of the game:
 
-A snap vote will be held during times of immediate need, such as deciding which option of an event is picked. A snap vote will be held in the official Discord Chat or counted in a livestream, those members who are not there will be treated as absent members. For a snap vote to pass, it requires a (½+1) majority of the present Councilmembers. The game will be paused for a Snap Vote, but not stopped.
-The circumstances that necessitate a snap vote are in the case of deciding which option to pick when an event fires, deciding to stop a session prematurely, or any matter that is immediate, during a session, and not otherwise provided for in this constitution.
 
-A ministerial vote is a vote that is held within the Ministry. For a ministerial vote to pass, it requires a (½+1) majority of the present Ministers. The game will be paused for a ministerial vote, but not stopped. Ministerial votes can be used for (but are not limited to) technical decisions that need to be made in the game, such as changing the game speed.
+- Urist McNoble: The main political figure, at gamestart he represents the Expedition Leader but can also represent all other aristocrats the game offers
 
-A session vote is one that is not immediate and can be suggested in the subreddit between sessions. If the Ruler or (⅔) of the ministers approve of the motion, they will put it on a ballot at least three days prior to the next session. If the vote is called for less than three days before the next session, then it can be balloted before the next session, but the results will not go into effect until three days after the ballot has been posted. The game can be stopped by a call for session vote if approved by a snap vote.
-The circumstances that necessitate a session vote are in the case of changing government type or rank, promoting or demoting a culture, choosing an available decision, selling provinces to another nation, making foreign alliances, making guarantees of independence, supporting the independence of subject nations, issuing warnings, threatening wars, supporting rebels, intervening in wars, breaking alliances, declaring wars, negotiating peace, joining coalitions, and creating laws.
+- Urist McMiner: Responsible for supplying the Fort with stone and minerals and working in conjunction to UristMcBuildingDesigner in order to create a productive Fort.
 
-In the case of emergencies when an action requires a session vote but needs to be done immediately, so as to prevent the termination of the session, a session vote action can be be overridden by the council by a unanimous agreement from the ministry and a majority in a snap vote.
+- Urist McForgemaster: Responsible for working with the stones, gems and minerals provided in the most efficient and luxurious fashion possible.
 
-An emergency is defined as any situation in which the circumstances would change by the time it was put to session vote in between sessions. E.g. the ruler needs to take a technology because by the time the session ends, it would endanger our capacity or wage war, or the technology would be more expensive due to institution ticks.
+- Urist McFarmer: Responsible for the production and supply of the Fort with food and booze.
 
-This amendment may not be used to pass any legislation, which always requires a session vote.
+- Urist McBuildingDesigner: Responsible for the architecture of the Fort, including the placement of buildings.
 
-A stop vote is a vote that requires immediate attention by as much of The Council as possible. When a stop vote condition is triggered, the game will be paused, saved, and stopped until next session. After the game is stopped, a vote will promptly be started on the subreddit to resolve the stop issue.
+- Urist McElfHater: Responsible for the supply and handling of the Fort’s wood stocks.
 
-Conditions necessitating a stop vote are in the cases of picking an idea group, calls for peace, receiving a call to arms, and the death, abdication, or usurpation of the Ruler.
+- Urist McLimbcutter: Responsible for the security of the fort, as well as the enforcement of its laws.
 
-A Law or a Motion may pass The Council with a simple majority (½+1) vote, and once a law has passed, it is sent to the Ruler who may choose to veto the law or allow it to pass. If the law is vetoed, the veto may be overridden by a (2/3) vote by ministers. This veto power does not extend to Motions, as they are less powerful than laws. When proposed, it should be made clear whether the proposal is a law or a motion.
-Laws are binding and enforceable as long as they are not unconstitutional. Law proposals must be formally written and as unambiguous as possible to avoid confusion.
 
-Motions are used to decide anything that requires a session vote, other than passing  laws. They can be written informally as long as the intention is clear.
 
-Most motions that authorize in-game actions only permit them. Ministers are not required to take that action unless the Motion explicitly says they are, and the violation of such a motion is illegal.
- 
-Council Members may propose a law or a motion at any time, but laws will only be voted during session votes. These sessions will be organized by a “Seneschal”, see [Art. 1, Sec. 5].
-After publication, the content of the law, proposal or petition may not be changed unless a High Judge confirms that the content and meaning of the issue do not change after the alterations made by the petitioner.
-If this is not the case, but the contents are changed, then the High Court may invalidate the petition with a ⅗ vote, requiring the petitioner to once again start a petition (this time with the new issue) if necessary fulfill any other conditions that are required according to the Constitution.
-It will be up to the Council Member who organizes the vote him/herself to inform the Seneschal when the issue has reached the requirements to be included in the session vote.
 
-Council Members may vote either yea, nay, or they may abstain. A missed vote is an automatic vote for abstain.
+Section 3: Divisions
 
-If a Council Member has something personal come up, they may appoint a proxy to vote for them until the time that they return. This time is not to exceed two weeks; any longer, and they may be subject to recall.
+Division I: Designations
 
-SECTION 3: The Ministry
+-Urist McNoble
+Set traffic areas
 
-The ministry is the elite tier of the Council. It is responsible for overseeing everything. That means, ducat and monarch point allocation, trade, diplomacy, etc.
+-Urist McMiner
+Mine
+Up Stairs
+Down Stairs
+U/D Stairs
+Remove Up Stairs/Ramps
+Channel
+Up Ramp
 
-Note, the creation of additional roles for specific purposes, i.e. treasurer, diplomat, admiral is perfectly fine even if it encroaches upon the powers of the ministry or the general, however, these roles should be created through laws, not amending the constitution.
+-Urist McForgemaster
+Smooth Stone
+Engrave Stone
 
-The ministry consists of at least three people elected using the Alternative Vote by the Council or appointed by the Ruler. A detailed explanation of this system can be found under [Art. 7, Sec. 1, §e]. These people, while they may be associated with a faction, are running independent campaigns, so one won't be voting for a faction in ministerial elections.
+- Urist McFarmer
+Gather Plants
 
- Elections for ministerial positions will be held on rotating schedules, except for the first election, where all ministers will be voted in at once.
+- Urist McBuilding Designer
+Carve Tracks
+Remove Construction
+Carve Fortifications
 
- The active ministerial members will play the game through multiplayer alongside each other, maintaining their own duties at risk of arbitration by the High Judges. Every minister will have access to the save file, but to play it separately from /r/democratiauniversalis is a bannable offense, in addition to this, editing the save file is illegal. Any laws which permit, or require, editing the save file are unconstitutional. Editing the save file, even to undo illegal or unconstitutional actions, is expressly forbidden and is a bannable offense.
+-Urist McElfhater
+Chop Down Trees
 
-Note: Exploration unit is a designation that the ministry can apply to any water or land unit that is being commanded by a “Conquistador” or an “Explorer”, the only requisition is that the unit is either in or heading to a region where there is some “Terra Incognita”.
 
-SECTION 4: Ministers, Term Lengths, and Elections
 
 
-i. 	The Ministry of the council shall consist of several Ministries, with each having a Minister to control them. The Ministers and Ministries that exist are:
 
-The Ministry of the Economy shall control trade, slandering of merchants, transferring of trade power, the justification of trade conflicts, trade embargoes and subsidies, colonial policy, building provincial improvements, the treasury, the economy tab, debt, exploration units and colonisation.
 
-The Ministry of the Interior shall control culture, papal actions, the stability and war exhaustion tab, creation of states, assignment and removal of lands to and from estates, granting seats to parliament, convincing parliamentary seats to vote for the current selected legislative proposal, province development, investing in ideas - but not selecting idea groups - and technology.
 
-The Ministry of War shall control the creation, destruction and sale of military and naval units, condottieri, forts, military and fleet basing access, assignment of commanders and the actual commanding of military and naval units with the exception of exploration units as defined earlier in Article 1, Section 3.
 
-The Ministry of Foreign Policy shall control all diplomatic and covert actions not assigned to another body.
 
-The Ruler reserves sole control over dynastic actions, the creation and dismissal of commanders, the setting of rivals, the selection of missions, interacting with the estates tab, abdication, disinheriting and proposing legislation to parliament
 
 
-Any powers not granted to a body above will be decided via a session vote. 
+Division II: Workshops
 
-The Ruler may be granted permission to use the powers of any Ministry by its Minister. This permission can be revoked at any time.
+- Urist McNoble
+Set traffic areas
 
-A Minister shall be elected to control each Ministry every six weeks in real time. Initially, ministers will be elected using the Alternative Vote laid out in [Art. 7, Sec. 1, §e] where they run as independents who may be affiliated with a faction. There is no term limit for Ministers.
+- Urist McForgemaster
+Jeweler’s Workshop
+Mason’s Workshop
+Smelter + Magma Smelter
+Metalsmith’s Forge + Magma Forge
+Kiln + Magma Kiln
+Craftsdwarf’s Workshop (only for stone/metalcrafting)
 
-When this amendment passes, the incumbent Ministers shall be given positions as follows:
+- Urist McFarmer
+Butcher’s Workshop
+Farmer’s Workshop
+Fishery
+Tanner’s Workshop
+Loom
+Still
+Ashery
+Kitchen
+Screw Press
+Quern
+Millstone
+Leather Works
+Dyer’s Shop
+Clothier’s Shop
+Soap Maker’s Workshop
 
-The Chancellor shall become the Minister of Foreign Policy.
-The Commandant shall become the Minister of War.
-The Steward shall become the Minister of the Interior.
-The Treasurer shall become the Minister of the Economy.
-Alternatively, if a law that calls for another election is passed with a majority of the Council voting Aye for it, an election will be held.
+- Urist McBuildingDesigner
+Mechanic’s Workshop
+Kiln + Magma Kiln
+Glass Furnace + Magma Glass Furnace
 
-Ministers, or a Session Vote, may create new “Secretary” positions and delegate some of their Ministry’s power to them. Ministers may choose how these positions are appointed or elected.
+- Urist McElfhater
+Bowyers Workshop
+Carpenters Workshop
+Wood Furnace
+Craftsdwarf’s Workshop (only for woodcrafting)
 
-Secretaries are to be regarded as a proxy of the Ministry as a whole.
-Secretary positions can only be dissolved by a Session Vote.
+- Urist McLimbcutter
+Siege Workshop
 
-Powers shall fall to proxies if someone does not attend a session. If they do not have a proxy, or their proxy is not present either:
 
-If a Secretary is not present, their power will go to their Minister.
-If a Minister is not present, their power will go to their Secretaries.
-If neither Ministers nor Secretaries are present, that Ministries power will go to the Ruler.
 
-Ministries are granted these powers to use on behalf of the Council. As such, laws passed by the Council may restrict or change how Ministries may use their powers.
+Division III: Menus
+- Urist McNoble
+Set Order
+Hauling
+Zones
+Locations
+Stockpiles
+Status - Stocks
+Being the Manager in name
 
+- UristMcForgemaster
+Status - Stone
 
+- UristMcFarmer
+Status - Animals
+Status - Kitchen
 
-SECTION 5: Recalling ministers
+- UristMcBuildingDesigner
+Buildings
 
-Ministers may be recalled in two ways, laid out below.
+- UristMcLimbCutter
+Points/Routes/Notes
+Burrows
+Status - Justice
+Military
+Civilian Alerts
 
-The first is where a Minister is inactive or betrays the public in some way. In this case, any council member may organize and have at least 5% of active councilors sign a petition for recall. If they do this and state a legitimate reason for recall as determined by the High Judges, a recall election will be held, and if a majority (½+1) of The Council vote to recall said councilor, they will be removed from office.
 
-The second starts the same, a Minister is inactive or betrays the public in some way. In this case, another councilor may assemble a petition of at least 20% of the active councilors calling for another councilors recall. Just like above, they must provide a legitimate reason for recall as determined by the judicial branch. Then, if a supermajority (⅔) of councilors vote to recall said councilor, they will be removed from office.
+
+ARTICLE II: Politics
 
-In either of the two cases above, if said Minister was a member of a faction, that faction chooses his/her replacement, and if said councilor is unaffiliated, an expedited by election is held for the replacement of said councilor. Details on this election can be found in [Art. 7, Sec. 2, §e].
+Certain jobs require its holder actively be part of the game on a personal level, in other words, be an in-game dwarf;
 
-A note on factions. A faction, while it may withdraw its support from an elected official, does not have the power to pull them from office.
+Section 1: The Council of Dwarves
 
-SECTION 6: The Seneschal
+All members of the community shall together form the Council of Dwarves.
 
-The Seneschal is the person who ensures that lawmaking runs smoothly and fairly. Their responsibility is to post the results of voting the day after the session is complete. These posts must detail which councilors voted for which bill and how they voted in a clear, concise manner of the seneschal’s choosing.
 
-Note, any councillor may apply to the job of Seneschal.
+The Council of Dwarves shall elect one Urist McElectoralCouncil. It is Urist McElectoralCouncil’s duty to prepare session votes, elections and other forms of voting. If no person is Urist McElectoralCouncil, then his duties will be delegated directly by the moderation team.
+The title of Urist McElectoralCouncil is excluded from the dual mandate prohibition, therefore any minister may hold the title of Urist McElectoralCouncil alongside his or her title of Minister or Judge.
 
-Failure to do these duties could easily result in recall using either of the processes laid out in [Art. 1, Sec. 5, Sub. a, Clause i] and [Art. 1, Sec. 5, Sub. a, Clause ii]. The only difference, is that in their petition, the organizers must specify whether they intend to recall the Seneschal just from his or her office as Seneschal, or as both Seneschal and Minister. 
 
-The Seneschal is elected in the same way Ministers are elected. As such the rules regarding their election in [Art. 1, Sec. 4] apply.
+The election of Urist McElectoralCouncil shall be as follows: first, Urist McNoble will announce a time in which he accepts applications, and all applicants will announce their candidacy to Urist McNoble. If only one candidate applies for the role of Urist McElectoralCouncil within the designated time for application, then Urist McNoble will appoint this person to Urist McElectoralCouncil. If more than one but no more than five applications are received by Urist McNoble, then an election will be organized for the applicants. If more than five people apply for Urist McElectoralCouncil, then Urist McNoble is to interview each applicant, and pick a shortlist of three people for the election. The Council of Dwarves will then vote on whether they agree with this shortlist, and if the shortlist passes with a majority (½+1), a regular election for these applicants will be held. The winner of this election will then be appointed Urist McElectoralCouncil by Urist McNoble.
 
-In the case that the public distrusts a vote carried out by the Seneschal, and a majority (½+1) of the the High Court rules that this concern is valid, the Seneschal must allow the High Court direct access to the ballots, so that the High Court may check and confirm that the process has been executed democratically.
 
- If the Seneschal resigns during a session vote, he will be requested to give the results for the session vote at an appropriate time, and the Ruler or the Interim Seneschal will release these results. 
-This is an exception to Article IV Section 1d (ii)
-The Ruler may also appoint an Interim Seneschal until the election of the next Seneschal
-In the event that there is no Seneschal, all duties of the Seneschal fall to the Ruler.
-In case that the resigning Seneschal does not give the session vote results to the Interim Seneschal or Ruler, all votes in the session vote must be done again as soon as possible. 
-This is an exception to the Ensurance of Endurance act. 
 
 
-The Seneschal may be recalled via a petition. If a majority (½+1) of the High Court rules that this petition and its reasons are valid, they must lead a public hearing, where the Seneschal is allowed to defend his case. If after this hearing the High Court rules that the Seneschal has failed to perform his duties properly, they may dismiss the Seneschal and a new Seneschal will be needed.
-The process for replacement in the case of just recalling their Seneschal position is simply to hold another vote among the council for the new Seneschal, and the process for replacement in the case that a Seneschal is removed from the Ministry as a whole is the same as laid out in [Art. 1, Sec. 5, Sub. a, Clause iii], but with the addition of a first past the post vote among the Ministry to determine the new Seneschal.
 
 
-SECTION 7: Statute of Limitations and Retroactivity
 
-Any legal mistakes that were made over 30 days ago should not be corrected for the sake of simplicity. This is to ensure the legal system continues to run smoothly and there are no lengthy legal battles over old mistakes.
 
-This applies to session votes. If a session vote was mistakenly considered passed and the error was not noticed for 30 days, then it legally did pass.
 
-For election-related mistakes, instead of 30 days, the time limit is the period of time until the last election.
+Section 2: Incarnation and Death
 
-Laws cannot have a retroactive effect. All laws come into effect the day they are passed, and no sooner.
+Any member of the community may request to “enter the game” to the Moderators in our Discord chat and will be assigned a dwarf, if any are available. You may specify things such as gender/qualities/characteristics but not all dwarfs are exactly as you want them, in the case of death of an “incarnate dwarf”, its controller may immediately require a new one, but ultimately it’s the Moderator's decision.
 
-Constitutional amendments cannot have a retroactive effect. All amendments come into effect the day they are passed, and no sooner.
+In the case of death request the moderation for a new dwarf, once the session is over.
 
+In the case of the death of an “incarnate dwarf” who holds any office in the community their position will be immediately retracted.
 
+In the event a minister dies who presently holds an office, and said minister has not appointed a deputy or successor before his death, then the duties of such office shall fall under the purview of Urist McNoble as Head of the Ministry until such time as a new minister may be elected.
+Urist McNoble may appoint a temporary deputy for the minister. While no direct approval is required, the Council of Dwarves may call the appointment up for a vote, and if the deputy is rejected, Urist McNoble must appoint a new deputy.
 
-ARTICLE II: THE RULER
- 
-SECTION 1: Role of the Ruler
 
-The Ruler is responsible for overseeing and actually playing the game. He or she represents the highest office of the government and follows parallel the rulership of each Ruler in-game.
+Should Urist McNoble die, the duties of his office shall fall to the next living minister as detailed in Article I Section 2 until a new Urist McNoble may be elected.
 
- If the in-game ruler dies or abdicates, then the Ruler player will also no longer possess the office
 
-If the in-game ruler names an heir, then this necessitates the current Ruler player to also select an heir.
 
- The procedure for selecting an heir is as follows:
 
- First the current ruler names 5-10 potential heirs at his discretion from the current list of active councilors, where no more than half of his selection belong to any one faction. Each candidate will be assigned a number from 1 to the total number of candidates.
 
- This list will be posted publically in a post on /r/DemocratiaUniversalis
 
- The following day, a discord bot will be used to generate a random number between 1 and the total number of candidates.
 
- The candidate assigned to the number picked by the discord bot will be become the heir apparent.
 
-If the ruler dies with no heir, all active councillors will be given the opportunity to “run” for the position of ruler.
 
- This period of “running” will last for one week.
 
- At the end of the period, all candidates will be assigned a number
 
- A discord bot will be used to pick a number between 1 and the total number of candidates
 
- The candidate assigned to the number picked by the discord bot will become the new ruler.
 
-If the ruler dies while his heir is too young to take the throne, or the nation finds itself in a state of interregnum, or becomes the junior member of a personal union, then the Lord Protector of the previous ruler will rule the nation in corpore as the ruler until such a time as a new ruler ascends to the throne.
 
-It is the responsibility of the Ruler to organize a schedule to play the game and stick to it. If the Ruler misses more than one scheduled sessions of the game without having announced his or her absence more than 24 hours before, the Ruler may be subject for recall. See below for clarification.
 
- If a Ruler fails to show up in time, then the Lord Protector will act as proxy as described in [Art II, Sec 9].
- 
-SECTION 2: The Barons
- 
-  The Barons are the state level of the executive branch, although they are purely advisory in nature. Barons may request the construction of buildings and the investment of monarch points into their provinces from the Ministry, but the Ministry are not obligated to comply with this request.
 
 
-  Barons are not elected, but are appointed by the Ruler. While a Baron can be appointed to govern any existing State or Territory in the realm, the only State that the Ruler is required to appoint a Baron for is the Capital State.
 
+Section 3: Voting
+There are two kinds of vote: Session votes and snap votes.
+Laws, amendments and long term decisions shall be decided on a “Session vote” or “Regular vote”, while small term decisions that require immediate actions such as declaring martial law shall be decided on a “Snap vote”.
 
-  A Baron can be removed from said position at the Ruler’s discretion.
+Each session vote shall be posted on the reddit page. A link to the reddit thread shall also be put on the official announcements channel on the official Discord server.
 
-SECTION 3: Balance of Power between Barons and Ministers
- 
-Barons are a purely advisory position and have no inherent power. However, the Ministry may choose to request advice regarding states or territories from the Baron of said state or territory.
 
+Each person shall have one vote and one vote only. Each vote weighs the same.
 
 
+On each ballot, the voter shall write his/her reddit username. The voter will also have to reply with “I voted” in the Reddit comment section.
+Failure to do either of these tasks will immediately invalidate the ballot.
 
+The content of each individual ballot is secret and may only be published under complete anonymity.
 
 
-SECTION 4: Generals
+When voting for an issue, a motion, a law, an amendment or something similar, people may vote either yes, no or abstain.
+An empty vote is considered an abstain.
 
-The Minister of War may choose to appoint one or more Generals for the duration of a war to assist the Ministry of War in controlling army units.
 
-Generals may be recalled using the standard process for recalling a Minister, or at the Minister of War’s discretion.
+When the votes are counted, only yes and no votes are counted. Abstained votes are not counted.
 
-SECTION 5: Admirals
 
-The Minister of War may choose to appoint one or more Admirals for the duration of a war to assist the Ministry of War in controlling naval units.
+Depending on the matter, a vote will only pass if a majority (½+1) or a supermajority (⅔) of the votes are yes.
 
-Admirals may be recalled using the standard process for recalling a Minister, or at the Minister of War ’s discretion.
 
-SECTION 6: Subject Executives
 
-In the case of the nation incorporating other countries as vassals, colonial nations, or personal unions, the Ruler can choose to appoint a council member as their de facto leaders. 
 
-The executives of vassal nations shall be referred to as Viceroys for Colonial Nations, Dukes for feudal vassals, Margraves for marches, Archbishops for theocratic vassals, Consuls for republican vassals, and Grand Chancellors for leaders of personal union subjects.
 
-These subject rulers will become the absolute directors of their respective subject nation, in charge of finance, military, and subject diplomacy.
 
-For a subject nation whose liberty desire is at least 50%, an ‘Independence Faction’ may be formed (one per subject nation under the leadership of the current ruler of the subject) by the current ruler of the subject, who seize total control over the subject as long as liberty desire remains at least 50%.
 
-In the case that a subject nation succeeds in declaring independence, either peacefully or by winning an independence war, then the current ruler of the subject nation shall take the position of total control over that subject nation so long as he/she likes. Any member of the subject nation’s Independence Faction must lay down his/her post within the council immediately (as he/she is no longer a subject of the main nation) and the Independence Party will seize total control over the now former subject nation.
-The now independent subject nation may still only have one faction controlling it.
-The ruler of the subject nation must have an appointed (in the case of a monarchy/theocracy) or elected (in the case of a republic) heir from within the Independence Party.
 
 
 
 
 
-SECTION 7: Executive Decrees
 
-The Ruler may issue a decree to create new legislation independently. The decree will go into effect immediately and does not require a vote.
 
-All previous “decrees” issued by Rulers before the passage of this amendment are retrospectively recognized as being Executive Decrees.
-Executive Decrees can be repealed with a Session vote, or at the discretion of the Ruler.
 
-If a Ruler has their Executive Decree repealed, they are then unable to issue new Executive Decrees unless the Council returns this power in a session vote.
 
-The actual text of the decree, along with the justification for it, must be posted on the subreddit in order for the decree to go into effect.
 
-Executive Decrees, like laws, are subject to judicial review and can be found unconstitutional. However, Executive Decrees have the additional restriction of not being able to contradict Council laws or Court rulings.
+Section 4: Elections
 
- Executive Decrees cannot assign powers that are already assigned by either the constitution or legislation.
 
-Executive Decrees can re-assign any powers held by the Ruler to another office.
+All members of the community (account on the subreddit and discord channel) may apply to any of the elected offices, the election shall use the “Next Best Alternative” voting system. Members will rank their candidates in order of preference and, while no candidate has achieved more than 50% of the votes, the candidate with the least amount of preference votes gets disqualified and has all its votes transferred to the next preferred candidate in the order of the voter’s preference.
 
-Executive Decrees cannot authorize, approve or make decisions on anything that normally requires a session vote.
+The election day has to be announced at least two and a half weeks before.
 
-Executive Decrees may change how offices appointed by the Ruler are appointed, and may even change them to elected offices.
+When an election is announced, each member shall have one week to announce their candidacy. After all candidates have been publicly announced by the organisation of the election, the candidates shall have one week before the election to run their campaign. No candidate may campaign outside the designated time, nor may anyone else advertise his/her candidate.
+If a candidate is found to campaign outside the designated week, the Court may rule that the candidate is disqualified from this election.
 
+The organisation of the election may organise public debates between candidates. The debates are to be regulated by the organisation, who has to ensure that the debate is held in a fair, smooth and civil way.
 
 
 
@@ -268,553 +262,398 @@ Executive Decrees may change how offices appointed by the Ruler are appointed, a
 
 
 
-SECTION 8: Recalling a ruler
- 
- A ruler may be recalled using the same process as recalling a Minister if (s)he has missed at least 3 of their own sessions or if (s)he has been absent for two weeks.
 
-The new ruler is decided by randomly drawing a candidate out of a pool that anyone may enter. The drawing takes place 3 days after opening of the pool. This drawing is organised by the Seneschal.
-Should the king have named a proxy, the proxy automatically takes the throne without a drawing.
 
-Section 9: The Lord Protector
 
-The Lord Protector acts as both a proxy and a Regent in case of absence of  a Ruler. If the Ruler can’t make it to a session, then the Lord Protector shall act as the Ruler by proxy.
-The Lord Protector is limited in his or her actions similarly to the limitations that the Ruler has as described elsewhere in the Constitution. In addition to this, however, the Lord Protector has several other limitations that are described in this section.
 
 
-Unlike a “regular proxy”, the Ruler is not responsible for the actions of the Lord Protector, so the Lord Protector is to be recalled if he or she does something wrong or something that is against the law or constitution.
 
+Section 5: Additional Roles and Titles
 
-If the Lord Protector cannot make it to the session, but fails to announce this at least 24 hours before the session starts while the Ruler did announce his or her absence at least 48 hours before the session starts, then the Lord Protector may be recalled on the grounds of failing to do his or her duties and/or illegitimate absence.
+Apart from the titles appointed before, people may also run for additional roles or titles as described below here.
 
+Ph.D Urist McDoctor MD is the Chief Medical Dwarf and head of all medical staff. He is responsible for any required declarations of sanity for the swearing in, or recall election, of a member of the Ministry or Judiciary. He is also in charge of appointing or removing any number of dwarfs to or from the position of Urist McDoctor at the request of Urist McNoble.
+Every dwarf, whether minister or not, may run for Ph.D Urist McDoctor MD.
+At the start of the game, Urist McNoble will be Ph.D Urist McDoctor MD. After the first term is over, these roles will separate and the roles can be acquired by two different persons.
+Urist McAssistantDoctor is any dwarf who, with the permission of Urist McNoble, has been appointed by Ph.D Urist McDoctor MD to perform any of the labors: Setting Bones, Diagnosis, Surgery, Suturing, and/or Dressing Wounds. No Dwarf may perform any labors associated with the role of Urist McAssistantDoctor without being appointed by Ph.D Urist McDoctor MD and the permission of Urist McNoble.
 
-There must always be a Lord Protector. The Ruler may not stall the appointment of a Lord Protector for more than one week, or he or she may be subject to recall.
-With the exception of the Ruler, the Heir, Judges, Moderators or people who are for any reason banned from being Lord Protector or proxy, every council member may be appointed or elected Lord Protector.
+Urist McMoneymaker is the broker: he or she will decide upon trade agreements with passing caravans. When a trade agreement is to be made, Urist McMoneymaker will talk with the person playing the game
+Every dwarf, whether minister or not, may run for Urist McMoneymaker.
 
 
-If the Ruler cannot make it to the session, but the Lord Protector can, then the Ruler may not move the session unless the Ruler has other strong reasons to do so (such as a majority of the Ministers being unable to make it to the session).
-If neither the Ruler nor the Lord Protector can make it to the session, then the Ruler may move the session to a later date or cancel it and wait for the next session.
+At the start of the game, Urist McNoble will be Urist McMoneymaker. After the first term is over, these roles will separate and the roles can be acquired by two different persons.
 
+The Highest Honor of ⚙Urist⚙ may be granted to one dwarf at any time by a vote of ⅔ of the community. Any citizen who assaults a dwarf who has presently achieved the honor of ⚙Urist⚙ is subject to extrajudicial summary execution by any means.
 
-If more than two sessions have been cancelled due to the same Lord Protector being unable to show up, then the Lord Protector may be recalled on the grounds of failing to do his or her duties and/or illegitimate absence.
+The extrajudicial Censure of any dwarf may take place via a vote of ⅔ of the community. A censured dwarf is subject to single combat with the next available threat to the fortress. A vote totalling more than ¾ of the community demands single unarmed and unarmored combat. Should such a dwarf find himself successful against such a threat by the will of Armok he is availed of any guilt, blame, blight, or dishonor that may have taken place before his censure.
 
+Urist McSpecialHammerer is responsible for the defense of the charge of Tyranny. Upon a formal declaration of tyranny by a petition of the community, Urist McNoble may appoint an Urist McSpecialHammerer to argue the charges of Tyranny on behalf of the accused. After a verdict and sentencing of the charge, the title of Urist McSpecialHamerer will be relinquished.
 
-The Lord Protector has no definite term length. When a new Ruler takes power, the new Ruler must re-appoint the Lord Protector in order for that person to keep the title. The re-appointment is not automatic.
-The Lord Protector is always allowed to lay down his or her title as Lord Protector. If the Lord Protector lays down his or her title less than 72 hours before the next session, then the session must be moved or cancelled according to [Art II, Sec 9 h].
+Section 6: Law Creation
 
+At any moment, laws may be proposed by any member of the community.
+A law cannot contradict any statement made in the entirety of the constitution.
 
-The Ruler appoints the Lord Protector from any eligible candidate he deems suitable. Once the Ruler has made his or her decision, the Council must approve of this decision with a majority (½+1) vote.
-If the Ruler finds him- or herself unable to appoint a suitable candidate, then the Ruler may call for an election similar to the one described in [Article II, Sec 9 g iii].
+In order to propose a law one must create a thread in the subreddit specifying in detail what the law proposes.
+The proponent of the law may not alter the law after it has been published without the explicit permission from a Judge that this law has not been altered in a way that changes the meaning and intention of the law. This Judge may not be from the same faction as the proponent.
 
+A law, before going to vote, needs to be explicitly supported by at least 15% of the members of the Discord chat.
 
-The Lord Protector is to be both supported and controlled by the Privy Chancellery. For this, the Lord Protector shall have access to the Privy Chancellery.
-The Lord Protector is, however, not part of the Privy Chancellery. Thus, whenever the Ruler is present, the Lord Protector shall not address the Privy Chancellery unless it is asked that the Lord Protector does so.
+In order for law to be approved it must receive at least the majority of the votes (½+1) of the community.
 
+A law may not be repealed within one week of being approved, unless the repeal of the law is accepted by a supermajority (⅔) of the votes. After one week has passed, the required threshold is lowered to the normal threshold of a majority (½+1)
 
-When the Lord Protector is ruling in name of the Ruler, then he or she may ask the Privy Chancellery for advice and support whenever the Lord Protector deems it necessary.
 
 
-Any action taken by the Lord Protector may be vetoed by the Privy Chancellery.
-If the Lord Protector acts as the Ruler by proxy, then the Privy Chancellery may veto any decision made by the Lord Protector if all present members of the Privy Chancellery agree to do so unanimously.
 
 
-If the Lord Protector acts as the Regent, then the Privy Chancellery may veto any decision made by the Lord Protector if a supermajority (⅔) of all present members of the Privy Chancellery agree to do so.
 
 
-If the Lord Protector still decides to go through with this action after the Privy Chancellery has vetoed it, he or she may be subject ot recall.
 
 
-The Lord Protector may lay down his or her function or be recalled in three ways. However, the Lord Protector may not be recalled in this way less than 72 hours before a session, to ensure that there will always be either a Ruler or a Lord Protector to be present to play the game.
 
 
-The first way is if the Ruler recalls the Lord Protector, or the Lord Protector lays down his or her function while there is a Ruler. The Ruler must appoint a new person as Lord Protector. If the Ruler has found a suitable candidate, then the Council must approve this candidate with a simple majority (½+1). If the candidate is approved, then the old Lord Protector is immediately replaced by the new candidate.
 
 
-The second way is if the Privy Chancellery or the Council wishes to replace the Lord Protector while the Lord Protector does not rule as Regent. The Privy Chancellery can only recall the Lord Protector if they unanimously agree to recall him, the Council can only recall the Lord Protector via a petition. After either of these actions has happened, the Council must approve of the recall via a simple majority (½+1). If approved, the Lord Protector will be removed from office, banned from the title of Lord Protector for at least 2 weeks, and a new Lord Protector must be found similar to the case when the Ruler recalls the Lord Protector [Art II, Sec 9 g ii].
 
 
-The third way is if the Privy Chancellery or the Council wishes to replace the Lord Protector while the Lord Protector rules as Regent, or the Lord Protector lays down his or her function while ruling as Regent. The Privy Chancellery can only recall the Lord Protector if they agree via a supermajority (⅔) to recall him, and the Council can only recall the Lord Protector via a petition.
-After either of these actions has happened, the Lord Protector will not immediately be recalled. Instead, an election must be held before the next session for the new Lord Protector. All councillors who wish to be candidate (including the current Lord Protector) will have at least 24 hours to announce their candidacy, after which an election will be held among the candidates. The ultimate election will then be held via a single-transferable vote election within the Privy Chancellery.
-If the Privy Chancellery consists of no more than 5 members, or no more than 5 members of the Privy Chancellery voted in the election, or the Privy Chancellery agrees beforehand with a majority (½+1) vote not to hold the vote within the Privy Chancellery alone, then the election will be held within the entire Council.
 
 
-In the case that the Lord Protector lays down his or her function less than 72 hours before the next session or the Lord Protector is convicted by the Court in such a way that he or she can no longer act as Lord Protector less than 72 hours before the next session, then the next session must be cancelled or moved to a later date or time that is at least 72 hours after the start of a new election for the Lord Protector.
 
+Section 7: Fort Design
+At any moment, any member of the Council (see Art. II Sec. 1) may submit a sketch or design for part of the Fort. If at least 15% of the Council supports this design (or if a Judge endorses it), then it shall go to the whole Council for a vote.
 
-If the Lord Protector is recalled or convicted or lays down his or her title less than 72 hours before the next session, then that person shall be banned from the role of Lord Protector for at least 4 weeks or so long as the current Ruler stays in power (whichever is longer).
+A majority of votes (½+1) is needed to pass a Fort Design.
 
+Section 8: Constitutional Upkeep and Amendments
 
+At all times, there will be one guardian of the constitution. It is the task of this guardian to keep a copy of the original constitution, a list of all changes they ever make to the constitution as well as an up to date version of the constitution.
+The guardians is directly appointed by the Moderation team. At present, the guardian is: ….
 
 
+If one guardian is forced to lay down his/her task and a successor is appointed by the Moderation team, then the guardian-emeritus will either grant unrestricted access or transfer ownership of his/her copies of the original constitution, the record of amendments and the up to date version of the constitution to the new guardian.
 
+In addition, there shall be one unnamed guardian, who will keep one copy of the original constitution with him.
 
 
+In order to ensure that each copy of the constitution can be edited at all times and in a fair way, the guardians are to:
+Ensure that only themselves and the Head Moderator can edit their own copy of the constitution. Other councillors, minister and judges may only see the copy, not edit or make suggestions or comments on it.
 
 
+Ensure that along with the copy of the constitution, a record is being held of the revisions on the document (“revision history”).
 
 
+Ensure that the copy of the constitution is saved on the cloud and not on a local drive that is susceptible to crashes, fire, errors etc.
 
+Constitutional Amending can be done in a way similar to laws. The proposer must organise a petition, if this petition has a number of signatures at least 20% of the number of active people, it will be added in the next session vote. If a supermajority (⅔) of the votes is in favor of the amendment, it will pass.
+Constitutional Amendments are to be of the same quality as the constitution. If an amendment is not of decent quality (because of grammatical errors, vague implications or contradictory statements), the Court may rule it invalid and the proposer must re-write his/her amendment before re-organising a petition.
 
+Similar to laws, amendments may not be edited after publication without the explicit approval from at least one Judge that is not in the same faction as the proposer. The Judge must approve that the edit does not change the meaning or intention of the law. If an amendment is altered in any way that is not approved by a Judge, the Court may rule to invalidate the petition, and the moderators must either remove the petition altogether or remove all signatures.
 
+As per exception, the contents of this specific section may not be amended without a special supermajority of ¾ of the votes.
 
-ARTICLE III: THE HIGH JUDGES
 
-SECTION 1: Role and Composition of the High Judges
 
-The role of the High Judges is to settle intragovernmental disputes of any kind.
 
-Enforcement of rulings by the High Court and Lower Court will be done by a moderator.
-For cases where one party bring up a dispute with another, the accusing party will be the prosecution while the given Court deliberates the case. 
-For cases where the Court or Council accuses a party or individual with breaking a law or aspect of the Constitution, the prosecution lies with the given Court itself.
-The High court does not have jurisdiction in matters pertaining to the rules of the Subreddit and does not have jurisdiction in regard to punishments enacted because of the rules of the subreddit.
 
 
-The High Judges shall be made of one court, the High Court, consisting of five High Judges. These people must not hold any other political office while a judge. While they may be associated or even a member of a faction, this is discouraged, and justices should strive to be as impartial and unbiased as possible.
 
-At the ratification of this constitution, there will only be three justices, but two more will be elected at which time that the size of the active community supports it.
 
-If it is deemed necessary, the High Court may, with a ⅗ vote, may create lower courts inferior to itself in order to aid in the prompt judgement of cases.
-If the High Council agrees unanimously, then the High Court can choose to take on a case directly in the High Court, bypassing any created Lower Courts.
-Lower Court Justices must be appointed by a simple majority of the minister, rulers, and High Judges from a list of candidates proposed by the High Judges.
-The High Court may dissolve any lower court with a simple majority vote from the High Justices. Disbanding a court must be accompanied by a reasonable explanation to prevent corruption of the High Court.
 
 
-SECTION 2: Duty of the High Judges
 
-The High Court is responsible for presiding over recall, specifically, deciding whether a reason for recall brought forth against any member of the government is legitimate. This can be decided with a ⅗ vote of the High Court.
 
-In the case that a justice is to be recalled (using the process laid out in [Art. 1, Sec. 5, Sub. a, Clause i] or [Art. 1, Sec. 5, Sub. a, Clause ii]), the ministry will vote on whether a reason for recall is legitimate, where the majority (½+1) decides.
 
-The High Court has the power of judicial review. This means that they may declare a law unconstitutional, and nullify it as they see fit. Note, the High Court may not challenge a law on their own. Their power of judicial review may only be utilized as in [Art. 3, Sec. 4, §c]. The High Court also does not have the power of Constitutional review at any time
-This means that the Court is expressly prohibited from ruling on the validity of certain parts of the Constitution. .
 
-The High Court is responsible for settling disputes between members of the government. This includes things like disputes between barons and ministers or between different councilors.
 
-In the event that a member of the community is suspected of violating the Constitution, the High Court may rule to determine if they have in fact violated it. The Court is hereby given permission to refer that member to the moderation for punishment or devise another punishment they feel is suitable for the crime. 
 
-Decisions made by the High Court cannot be appealed as their decisions are final unless overruled by a ⅔ majority of the council which will cause the case to be reopened.  Decisions made by the Lower Courts can be appealed to the High Court for judgement but cannot be appealed higher to the Ruler.
 
-Note, the High Court is specifically barred from intervening in intrafraction matters unless a dispute or problem threatens to tear the sub apart and spell the end of the game at the court’s discretion.
 
 
-SECTION 3: Appointment and Term Length of the Justices
 
-The High Court shall, like the general, be appointed by the ruler. This ruler will look at a list of candidates, and decide on five potential justices. Once this list has been made, a confirmation referendum must be held for each candidate, and if a majority confirms, they are appointed to the court. If any one nominee is not confirmed, a new one must be picked from the original pool until there are five confirmed High Judges.
 
-High Judges may serve a term of up to 9 weeks, at which point the candidacies for court seats must be opened up again, and the process started over. High Court Justices may serve a maximum of three terms over the course of one game. 
 
 
-Justices on the low courts serve terms of eight weeks, at which point candidacies for court seats must be opened up again, and the process started over. Lower court justices may serve a maximum of three terms over the course of the game.
 
-Justices on any court may be recalled by a majority vote from councilors (½ + 1).
-Justices on the Lower Court may be recalled through a process similar to the recall of other government members. If 10% of the community files a petition for recall or 40% of the High Judges (⅖) call for recall, then a 5 person Jury will be assembled to hear both sides of the case and decided if the petition is legitimate. If it is deemed legitimate by the Jury the Lower Court Judge will be removed from their post.
-The Jury will be made up of 5 randomly selected volunteers. Volunteers will place their name on a reddit thread to be considered. After a given recruitment period, each volunteer’s username will be placed in random.org. The 1st five members will be selected for the Jury. If there are less than 5 volunteers then the jury will consist of 3 members. If there are two or fewer volunteers the recruitment will stay open until 3 members volunteer.
 
 
 
 
 
-SECTION 4: Procedure for Hearing Cases
+Section 9: Terms
 
-As stated in Sec. 2, there are four types of cases that the High Court can hear: Deciding whether reasons for recall are legitimate, judicial review cases, and intragovernmental disputes. The processes for each of these cases is laid out below.
-Statutory Hearing are to be held when the Court is required to make a decision by either legislation or the constitution, but that decision does not fit into any of the three other types of cases.
+There is no limit on how many terms a Minister may serve. So long as a Minister keeps announcing his/her candidacy, doesn’t overstep the law, keeps getting re-elected by the Council of Dwarves and for no other reason is deemed ineligible, he/she is eligible for the role of Minister. This is to ensure that skilled Ministers don’t get penalized for sitting very long.
 
-In the case of recall, if a petition is organized with a sufficient number of councilors, barons, or ministers, having signed it, the organizers must notify the High Court, and the High Court must make a decision as to whether their reason for recall is legitimate within three days, to be posted publicly on the main subreddit.
 
-In judicial review, any councilors may request a law be reviewed by the High Court, and if at least ⅖ justices agree to hear the case, a decision will be made as to said law’s constitutionality within three days of agreeing to hear the case.
+A minister or Judge may be recalled in case that he betrays the public, breaks a law, becomes a tyrant, or fails to attend more than two sessions.
 
-There are two types of intragovernmental disputes, each type originally presided over by a lower court. Both are handled differently, and the High Court is above each in any circumstance.
+Any motion to recall an elected or appointed official shall compulse a declaration of sanity or insanity by Ph.D Urist McDoctor MD.
 
-The first is disputes between two members of the government, or a breach of the Constitutional law. This could either be between two councilors, or between the Court vs the perpetrator. If not hearing the case would endanger the sub, the case must be heard. Otherwise, ⅖ of the High Court Judges (or Lower Court justices if applicable) must agree to hear the case. The court hearing must take place within two days after the agreement to hear the case. Both sides must have made their argument by then. The High Court (or Lower Court if applicable), within one day, will make their appropriate ruling.
+If the motion to recall concerns Ph.D Urist McDoctor MD., the declaration of sanity or insanity may be made by any Urist McAssistantDoctor.
 
-The second is a dispute between two branches or parts of government. This would be something like a dispute between the council and the ministry, the ruler or the barons, or something along those lines. In this case, the High Court(or Lower Court if applicable) must hear the case within three days of being notified if ⅖ justices agree to hear the case or if not hearing the case would endanger the sub. Both sides will pick a representative to present their argument, and once both sides have finished, the High Court(or Lower Court if applicable) will, after a period of discussion not to exceed one day, make an appropriate ruling.
+Any member of the community may start a petition to remove a certain individual from the Ministry, if ⅕ of the community signs it, the petition will be put to a vote among the Court, a majority (½+1) of the total votes is required for the minister to be recalled, if the majority of the Court doesn’t approve of the recall then a supermajority (⅔) of the total votes is required for the recall to pass.
 
+Any member of the community may start a petition to remove a certain individual from the Judiciary, if ¼ of the community signs it, the petition will be brought to the head of the Ministry for his ultimate decision.
 
-For all cases under consideration by a Lower Court that has been established as per [Art. 3, Sec. 1, §c] , the Lower Court will make decisions based on a simple majority of its justices.  If a simple majority is not reached in one of the parties’ (the defendant or the plaintiff) favor they may file an appeal to the High Court who may choose to hear the case and rule as they see fit. 
+At no point shall a person hold a position in both the Ministry and the Judiciary at the same time, nor shall a person hold two positions in the Ministry or two in the Judiciary. Exceptions are to be named at the article describing the role itself.
 
 
+
+ARTICLE III: Judicial Branch
 
+Section 1: The Court
 
+The Court shall exist to resolve disputes, which are both intragovernmental disputes and the breaking of laws or the constitution.
 
+These Disputes, when the Court can not be represented by dwarves, will be resolved by the Ministry [see Art. I]. The Ministry is not capable of Judicial Review.
 
+The Court may punish individuals with both community punishments or in-game punishments though being Permabanned is the worst punishments an individual may receive, reserved only for the most dire of misdeeds.
 
+Section 2: Urist McJudge
 
+When there are enough dwarves in game to represent the Three members of the Court (called Urist McJudge), they shall be elected by the General Public to serve a term of no more than 10 in-game years, until they are truant for two sessions, or removed by a recall election.
 
 
+No faction shall hold more than one Urist McJudge in the Court. If Urist McJudge defects to a faction which already has another Urist McJudge in the Court, then it’s up to the faction to decide which of the Urist McJudges will remain in Court.
 
 
+Urist McJudge shall serve terms of two months.
+Urist McJudge may not serve more than two consecutive terms. If Urist McJudge has served two consecutive terms, he or she will become re-eligible for the role of Urist McJudge after one term of not being Urist McJudge. This is to ensure that skilled Urist McJudges don’t get penalized for sitting very long, without allowing the Court to become dominated by one specific Urist McJudge.
+Section 3: Judicial Review
 
+Enacted laws are subject to dismissal in whole or in part by a majority vote (½+1) of the Court when found to be in direct conflict with any part of this document or its amendments.
+In order for the court to hear a case in challenge of the constitutionality of a law the law must be shown non-moot.
+Findings of Judicial Review may only be overturned by another hearing by the Court or an amendment to this document (Art. II Sec. 7 § 5).
 
+Section 4: Scribes
 
+Urist McScribe is the archivist of jurisdiction. Each Urist McScribe will keep track a record of all cases that happen during his or her term. For each case, there must always be at least one Urist McScribe present to keep track of what is said during cases. If a Urist McScribe cannot attend the case, he or she must make a copy of the chat history, and not of what other Urist McScribes have written down.
 
 
+Urist McScribe is appointed by a majority (½+1) of the Court with approval from a majority (½+1) of the Council of Dwarves.
 
 
+Urist McScribe is exempted from the dual mandate prohibition in the way that Urist McScribe may have any additional title within the Ministry, but not within the Juridicial.
 
 
+Urist McScribe has terms of four weeks.
 
 
-
-
-
-
-
-
-ARTICLE IV: VOTING PROCEDURE, COUNCIL REGISTRY, AND ACTIVE ROLL
-
-SECTION 1: Procedure for ensuring free and fair elections
-
-In any vote the voters are required to write their reddit username.
-
-They must comment on the voting thread with the words: I Voted.
-
-If they do not do this their vote will not count.
-
-Those in charge of running the elections will then check the votes against the comments
-The content of each person’s ballot must remain completely secret and may only be published under complete anonymity
-The only case where upon the anonymity of the ballots may be infringed is when following [Article I, Section 6 iii] the High Court is given access to the votes by the Seneschal or his/her equivalent deputy.
-
-SECTION 2: The Council Registry
-
-The Council Registry is a list of all voters eligible to vote in elections, referendums, or other public votes of any kind. One should sign up with the council registry immediately after joining the subreddit. If you are not a member of the council registry, you may not vote.
-
-The purpose of the council registry is to first, keep a list of all the voters on the sub and give us a list of usernames so that PMs may be sent out whenever elections or referendums are held. This will serve to keep people coming back and be more active on /r/democratiauniversalis.
-
-SECTION 3: Maintenance of the Council Registry
-
-The maintenance of the council registry, along with elections, is the responsibility of the Seneschal. They may run it any way they like, so long as it follows these guidelines.
-
-The council registry and the page where one can register to vote must both either be stickied, or linked inside a stickied thread. This is to make it easy to register as to not drive away new players.
-
-Nobody may be rejected from or kicked off the council registry except for the reasons highlighted in this section.
-
-The council registry must be updated at least every three days with new voters and removed voters. 
-In order to qualify to be a councilor, one must do nothing more than have a reddit account. It is preferable that the account is a few weeks old, just so we know that it’s not a duplicate, but it is not required. However, if you're a person reading considering making an account just for this subreddit, don’t. It looks suspicious.
-
-SECTION 4: The Active Roll
-
-In addition to managing the Council Registry, the Seneschal will also manage the “Active Roll”, which is a list of users who voted in the last election or session vote.
-
-The Active Roll is what will be referenced when judging the number of “Active Councilors”
-
-If a councilor is removed from the Council Registry, they are also removed from the Active Roll.
-
-The only other way to be removed from the Active Roll is to not vote in the last election
+At all times, there must be at least two and at most four Urist McScribes. These Urist McScribes serve staggered terms: at the beginning, there shall be two Urist McScribes, with one of them randomly assigned a term of only two weeks. If later on more Urist McScribes are appointed, they must serve staggered terms so that no two Urist McScribes are to be replaced in the same week.
 
 
 
 
 
-ARTICLE V: POLITICAL FACTIONS
+ARTICLE IV: Game
+Section 1: World Creation
 
-SECTION 1: Requirements to Form a New faction
+The game world will be created at version 0.43.03, and the game shall be played on the same version.
+The player will have to use [DFHack/Dwarf Therapist, tbd.] version [v37.0.0] as a tool to set the labours of the dwarves.
 
-A new faction may be formed if they have amassed at least five members, have shown an organized system for choosing candidates or otherwise running the faction, have adopted a platform regarding their political platform and/or ideology, have established a faction leader(s), and have had their membership approved by the moderation team (to make sure they’re not just a brigade from another sub or alt accounts of other voters).
+The conditions of the world creation are as follows:
+World Size: Medium
+History: Short
+Number of Civilizations: Medium
+Number of Sites: Medium
+Number of Beasts: High
+Natural Savagery: High
+Mineral Occurrence: Sparse
 
-When and if the council registry reaches two hundred members, factions will require ten members to be considered as a new faction.
+Section 2: Embark
 
-If the council registry exceeds five hundred members, the rule regarding number of people required for formation of a new faction is up for review, calling for a session vote, and may be changed as they see fit, with approval from the Supreme Court.
+The embark area shall be chosen by a simple popular vote.
+In order to have your preferred embark area in the competition, send a print screen of your chosen area to a stickied subreddit thread, with visible “Local”, “Region” and “World” mappings.
 
-Factions must keep their number of faction members accessible to the Ruler.
+The embark area cannot be smaller than 3x3 or exceed 6x6 
 
-A councilor may only be a member of one faction.
+The print screen with the biggest number of individual votes wins.
 
-A new faction shall be accepted or rejected by the ruler in order to prevent the creation of non-serious factions or similar factions. If the ruler rejects a faction, they must state a legitimate reason why they have chosen to do so.
+The embark settings shall be chosen by a simple popular vote at the same time as the previous one.
+In order to have your preferred embark area in the competition, send a series of print screens of your settings to a stickied subreddit thread, detailing where each “points” are being spent.
 
-The non-serious rule does not apply to names. If there is a group with a healthy amount of members, an organized system, and a good platform, but they want to be named the ‘Falafel Faction?’ That's totally fine.
+The print screen with the biggest number of individual votes wins.
 
-If a group feels it was unjustly denied becoming a faction by the ruler, they may take this up with the High Court. This falls in the ‘dispute between different parts of government’ type of case.
+The mods reserve the right to disqualify any proposed embark if they deem it outline and/or description of said embark unclear or unordered.
 
-If they feel it is necessary, the ruler is allowed to establish additional requirements to become a faction. However, these extra requirements are subject to judicial review by the High Court, and the ruler is specifically barred from setting restrictions on the number of factions.
 
-SECTION 2: Dissolution and Merging of factions
 
-A faction may dissolve itself at any point with a majority (½+1) vote of its members. Any members of a dissolved faction keep their political offices and have a choice of switching factions or becoming independents.
-In the case where a faction is inactive it may be forced to be disbanded by the high court with a majority (½ +1) vote.
-For a faction to be considered inactive it must either:
-Only consist of one member, or
-Have less than two people from the party in question vote in the previous three session votes.
 
-Any number of political factions may merge into a single political faction. The ruler, must approve of the merger and a referendum among each faction’s members must be held, and a majority vote (½+1) for yes to a merger must happen.
+Section 3: Gameplay and the Player
 
-This new faction must also submit a new platform and organized system. Said new faction must be different; one faction shouldn't just absorb another.
+The game shall be played by one “player”. The player is the person who controls the game and performs the actions as tasked by the ministry, the laws or any snap vote that is held during gameplay.
 
 
+The player will livestream the game to Twitch.TV, and will also be connected to the voice chat on Discord.
+All ministers or their respective proxies will also have to connect to the Discord voice chat or an equivalent communication software.
 
-
-ARTICLE VI: ELECTIONS
+ARTICLE V: Factions
+Section 1: Founding a Faction
 
-SECTION 1: Election Systems
+Any player may found a faction if they have at least five supporters.
+If there are more than 5 factions or more than 100 people in the game, the required amount of supporters to found a faction will rise to at least 5	% of all people.
+     Section 2: Rules on Factions
+A faction may have any name, so long as it is not deemed offensive to other people.
+The Moderators reserve the right to reject a faction name if they consider it offensive to other people. If the faction founders do not agree with this, they may appeal to the court.
 
-There shall be three main electoral systems used, each in different settings. Unless this constitution is amended, these systems must be used in each of their apportioned settings.
 
-The first system used is simple majority voting. This is where a group of people, such as judges, barons, ministers, or just councilors all vote yes or no on one issue or bill, and a decisions is reached depending on which way a majority (defined as ½+1) vote. This system is used for referendums, voting on bills, and making decisions in the ministry.
+Being a member of a faction or independent has no legal status, barring any exceptions which will be named wherever they apply (such as no two judges may be the member of the same faction).
 
-The second system used is simple first past the post voting. This is where each voter gets a single vote which they can apply to a single candidate. This system is used for runoff elections and votes among the legislature to elect the Seneschal.
 
-The third and final system used is the Alternative Vote, hereby referred to as such. This election works where each voter gets three votes, a primary, a secondary, and a tertiary. They may apply these votes to the three candidates they like the most, giving their favorite the primary, second-favorite the secondary, and third-favorite the tertiary. A voter does not have to give a secondary and tertiary vote if they don’t want to. Voters may only give one vote to a specific candidate.
 
-The first choice votes will be counted and if one candidate wins a majority, (½+1) votes, they will automatically win.
 
-If no candidate wins a majority in the first round, the person who got the least amount of votes will be eliminated, and their votes will be transferred to the voters’ next choice candidates.
 
-This process of elimination and relegation continues until one candidate garners a majority of votes.
 
-SECTION 2: Election Times
 
-Whereas election times should be minimized on the sub in order to maximize productivity towards advancing the nation, election proceedings as listed in this section, including debates, campaigning, political announcements, and otherwise should follow these guidelines.
 
-Election times, defined as times when election proceedings for a government office are being held, should be limited to the timeline laid out below. Two weeks before voting on a government position is to proceed, the Ruler is to make an announcement thread where candidates and if it applies, factions may announce their candidacy or list of candidates.
 
-There must be at least two questioning threads or debates held during election times. One where the press may ask candidates questions, and another where councilors may submit questions to the candidates, similar to a town hall. Both of these questioning threads must be open to candidates for at least 24 hours. If there is no active press to hold a press debate, then there may just be a town hall which must stay open for at least 48 hours. To qualify for an election, a candidate must answer at least one question in either of the questioning threads.
 
-Candidates are limited to one post (not comment) per day for campaigning during election times, excluding their announcement, which must be limited to the announcement thread.
 
-In cases where a position is vacated or the official holding the seat is recalled, an expedited election will be held to put somebody in said seat. This election is essentially a compressed version of a normal election, except the debates and questioning is limited to two days, and the time for voting before the counting is limited to a single day.
+Section 3: Merging, Splitting and Disbanding Factions
 
-The exact timing of debates and elections may be changed by a margin of two days either way at the discretion of the Ruler or Seneschal. These regulations (only those regarding timing of elections) are null until the second election; the first elections will be done entirely at the Ruler’s discretion.
+At any time, two or more factions may propose a merge. The concerning factions must publicly announce their desire to merge, their new name, and a vote must be held within each of the factions. If all the factions individually approve of the merger with a majority (½+1) vote, then the factions will merge and form a new faction under the new name.
 
-The ballots for all elections are locked three days prior to election day. A locked ballot means no candidate can be added to the ballot, but a candidate can still be withdrawn if they request it. 
 
+At any time, a faction may decide to disband. The concerning faction must publicly announce their desire to disband, and a vote must be held within the faction. If the faction members approve of the disbanding with a majority (½+1) vote, then the faction will officially stop to exist and the former members may choose to remain independent or to join a new faction.
 
 
+If any faction is found to control more than 40% of the active voters, then the Court may rule to have that faction disbanded for a period or time, split up into several different factions, or have it closed for further applicants until it reaches a lower threshold of active voters.
+If a party gets split up, then the Court may additionally rule that the new parties are not allowed to join or form coalitions together in order to ensure that this new coalition will not de facto become the successor of the original party.
+Section 4: Coalitions
+Parties are allowed to form coalitions of multiple parties. For this, they must publicly announce their desire to form a coalition, a name for the coalition, as well as areas on which the parties will be cooperating.
 
 
+No party may use a coalition to circumvent the rule that limits party influence to 40%. If any coalition is found to control more than 40% of the active voters, then the Court may rule to remove parties from the coalition or to completely disband the coalition.
 
 
 
-SECTION 3: Prohibition of Dual Mandate
 
-No one person may hold offices in more than one branch of government simultaneously. In addition to this no one person may hold more than one office in the same branch of government. The branches of government are defined as:
 
-The Ruler
 
-The Ministry - defined as any office that entitles people to actually play during a session, excluding proxy roles and the Ruler.
 
-The Judicial Branch - defined as the judges on any court.
 
-The Legislative Branch, should one exist. Defined as people with special legislative powers, excluding the Ruler and Councillors.
 
-This section does not apply to any offices outside of the branches of government defined above.
 
-Temporary Dual Mandate is not punishable as long as the offender resigns from positions as necessary to end their dual mandate as soon as possible.
 
-Laws that create new positions may define which branch of government the position is a part of, in which case the definitions above will not be used.
+ARTICLE VI: Moderation
+Section 1: Rules on Moderation
 
-Any position that someone, for whatever reason, cannot resign from does not contribute to dual mandate.SECTION 4: Idea Group Selection Process
+The entirety of this article is protected by special rules from the generic constitutional amending.
+No law can decide on or limit what Moderators can and cannot do. Only the outlines of this Article can.
 
-1.  When the nation has taken Administrative technologies 4, 6, 9, 13, 17, 21, 25 or 28, the Idea Group Selection Process will begin. 
 
-2. Upon the beginning of the Idea Group Selection Process, the Seneschal must create a Reddit thread for nominating idea groups. 
-If the Seneschal fails to create a thread within 36 hours of the end of the session that resulted in the beginning of the Idea Group Selection Process, the Seneschal may be recalled. 
+In order to amend this article, a special supermajority of ¾ of the Council of Dwarves must approve of the amendment.
 
-3. In the Reddit post, every Councillor may post one idea group that they want to nominate. If an idea group has at least five nominations, then it passes into the next stage of the Process.
 
-4. After a certain amount of time, the Seneschal must create a voting thread where Councillors        can vote for idea groups via the method described in Art. 2, Sec. 4, §d
-The amount of time that the Seneschal has to create the thread is dependent on other laws that decide timings for elections.
-The idea group vote may be put in a Session Vote or in a entirely different thread as the Seneschal deems fit. 
+Moderators reserve the right to amend the contents of this specific article if they deem it necessary for the proper execution of moderation.
+For this, at least the Head Moderator and two other Moderators must approve of the amendment.
 
-	5. After the elections of an idea group, the King is obligated to choose that idea group when there is an open slot available. 
-If the King does not choose that idea group within six months of choosing the required technology, or chooses an entirely different group, the King may be recalled. 
 
-	6. If a member of the public is displeased with the idea group that has been chosen after the completion of the process, they may start a petition against it. If the petition is successful, the Seneschal must start the Idea Group Selection Process again. 
-The petition will be a normal law proposal as described in Art. 1, Sec. 2, §b
-If the Seneschal fails to create an idea group nomination thread within 24 hours after the results detailing the passing of the motion, the Seneschal may be recalled. 
-The idea group that was previously chosen may not be nominated again in the next nomination thread. 
+Moderators are to remain unbiased and non-affiliated with any faction during their terms. Therefore, Moderators may during the course of the game:
+Never join a political faction, to ensure a fair and unbiased view to all members of the Council of Dwarves.
 
 
+Never run for any office, or otherwise be elected or appointed for an office.
+The only exception to this is that a maximum of two Moderators may run for an elected or appointed office at the start of the game to ensure a smooth start.
 
 
+Never take part in any Judicial interaction, be it the appointment of Urist McJudge or Urist McScribe: they are to remain completely neutral on all Court cases.
 
 
 
 
-ARTICLE VII: CONSTITUTIONAL UPKEEP
 
-SECTION 1: Protectors of the Constitution
 
-There shall be one Protector of the Constitution. Their duty is to maintain the constitution, and ensure that it is only changed when approved by this constitution. 
 
-The Protector shall possess a backup of the constitution before EVERY change he or she makes to the Record of Amendments google doc.
-The Protector must also upload every constitution backup he saves to the head admin, which will then add it to the wiki.
 
-The Protectors, unless they are deemed inactive, or are making unauthorized changes to the constitution, in which case they will be removed and replaced, have unlimited terms.
-Recalling a protector is done so by the same process laid out in [Art. 1, Sec. 5, Sub. a, Clause i] and [Art. 1, Sec. 5, Sub. a, Clause ii]
 
-As an additional precaution, a fourth, unnamed person will possess a copy of the constitution in its original form.
 
-The process to elect the protector of the constitution is the same as the one stated in [Art. 6, Sec. 1 Sub. d]
 
-SECTION 2: General Amendments to the Constitution
 
-Amending the constitution to add, change, remove anything of substance (something that could affect government functions) is a fairly lengthy process, and for good reason. Changes to gameplay should be done through legislation, not through amending the constitution. It should only be amended if it is standing in the way of a necessary or very popular change.
 
-In order to amend the constitution, one must first write a valid proposed amendment, then have a petition signed by at least 10% of the active council. The petition must clearly display the proposed amendment, or contain a link to it. Once this has been achieved, the proposed amendment is put to a vote, and at this point the proposed amendment may no longer be edited. A supermajority of the councilors who voted in the last election (⅔) must approve the change. Anything can be amended by this method, save for items laid out in [Art. 7, Sec. 5].
+Section 2: The Moderation Team
 
+The moderation team consists of one Head Moderator and three Moderators.
 
-After an amendment is approved by The Council, the starter of the petition must take it upon themselves to notify the Protectors, and work with them to make the change.  Only the Protectors may perform the actual edit, and the only changes that can be made are those specified in the proposed amendment, exactly as they are written in the proposed amendment. The amendment will be added to a separate “Record of Amendments.”
 
-In order for a proposed amendment to be valid, it must clearly highlight the text of the amendment. This can be done using the writer’s preferred method, but it is encouraged that changes are highlighted, underlined, or bolded.
+Moderators serve staggered terms of three months.
+This means that each Moderator serves terms of three months, however at the start one moderator serves one month, one moderator serves two months and one moderator serves three months.
 
-SECTION 3: Simple Constitutional Fixes
 
-These simple constitutional fixes are the only changes to the constitution the protectors may make without the people’s approval. These are things like fixing grammatical errors or awkward wording. If it doesn’t affect the way a phrase is interpreted, it can be done.
+The Head Moderator has no limit on how long his/her term lasts. The only way the Head Moderator to be replaced is if either the Head Moderator steps down as Head Moderator or if the Head Moderator is removed from his/her position by the rest of the Moderation Team.
 
-In this case, the Ruler would notify the Protectors that they had a change to make, said Protectors would approve it and then make the actual change.
 
-SECTION 4: Emergency Constitutional Amendments
+The Head Moderator may always decide to step down as Head Moderator.
+The Head Moderator may appoint his/her replacement from within the Moderation Team.
+If the Head Moderator also want to resign as Moderator, then he/she will have to announce a Moderator successor similar to how other Moderators may do this. This successor is ineligible to immediately become Head Moderator (so that only ‘experienced’ moderators can become Head Moderator).
 
-The Ruler may go to the Protectors to change the constitution without holding a vote, if and only if it is deemed a very needed and urgent amendment. This must be announced to the subreddit with justification.
 
-The Council must hold a vote within 72 hours of the emergency amendment, where ⅔ of The Council must approve. If the amendment is not approved or a vote is not held within the appropriate amount of time, the amendment is automatically deemed null.
+If the Moderators find that the Head Moderator is abusing or not at all using or in any other way not properly using his/her powers as Head Moderator, then they may unanimously decide to remove the Head Moderator from power. They may decide whether to only remove the title of Head Moderator or to completely oust the Head Moderator from the Moderation Team.
 
-SECTION 5: Limits on Constitutional Amendments
 
-Some parts of the constitution cannot be modified by the process laid out in [Art. 7, Sec. 2, §b and §c]. As in they may be changes through a different process.
+When a Moderator’s time is up, the Moderator will announce his successor. This successor is to be approved by the Head Moderator and at least one of the other two Moderators. If this successor is not approved, then the Moderator has to try and find a new candidate.
+If for any reason the Moderator is unable to find a suitable candidate, is unwilling to do so, is unable to be contacted or for any other reason cannot find a candidate, then the Head Moderator is to find a candidate that both the other remaining Moderators approve of.
 
-The whole of Art. 7, this article, must be changed through this more difficult process, and may not limit the Ruler’s ability to pass emergency amendments. 
 
-The process required for amending Article 7 follows the same format as a regular amendment, however the petitioners must gather 25% of active councilors to sign their petition, and in order to pass, the amendment must receive a ¾ supermajority of active councilors in a general referendum.
+If a Moderator for some reason is forced to lay down his/her function before the entire term is up, then the Moderator will announce his/her candidate similar to as if the Moderator’s time was up. The new Moderator’s first term will be the remainder of the term of the old Moderator.
 
 
-
-ARTICLE VIII: STARTING THE GAME
+If the Moderators of Head Moderator find that a Moderator is abusing or not at all using or in any other way not properly using his/her powers as Moderator, then they may unanimously decide to fire the Moderator from the Team. The fired Moderator does not have the right to appoint a successor.
 
-SECTION 1: Game Settings
+Section 3: The Powers of Moderators
+Moderators must always have access and administrator rights to every Discord- or other chat-related server that deals with Dwarven Democracy. This is to ensure that the players keep to the rules set by the Moderators. Any group chat concerning more than three people also falls within this category.
 
-This list of settings shall go in order of top to bottom in the Europa Universalis user interface.
 
-The picking of the nation is done by the people, and is laid out in the section directly after this.
+Moderators reserve the right to issue kicks, bans or mutes on Discord and Reddit whenever they deem it necessary.
+People may get muted if the Moderators deem that they have been spamming, swearing, discriminating or in any other way showing excessive use of language on any chat.
 
-The game shall be played from the 1444 Start Date
 
-The difficulty of the game shall be ‘Normal’
+People may get banned if the Moderators deem that they have been blackmailing or threatening other people or in any other way crossed the boundaries between the game and real life.
 
-The speed of the game may be decided to change at any time via a ministerial vote. Any Minister or Ruler can ask for the speed to be changed, and if opposition exists it will be decided via a ministerial vote.
 
-Once the above five settings are selected, no other button shall be pushed, save for ‘Play.’ None of the advanced settings shall be changed. 
+People may get banned if the Moderators discover that they have been using secondary accounts for circumventing mutes or bans, for manipulating votes, or in any other way violating the Constitution. Being punished means you must also suffer your punishment and not try to circumvent it in any way.
 
-Except for the section referenced in the subsection above, no modifications to the game (such as custom nations not in the base game) are allowed.
 
-This game of Europa Universalis 4 is to be played with all expansions enabled. This includes all DLCs which provide gameplay content (DLCs which provide visual content are not required).
 
 
-SECTION 2: Choosing the Nation
 
-The choosing of the nation is one of, if not the most important decision in this experiment. It is decided therefore, that it is the people and the people’s right only to decide who they will play.
 
-On the announcement and reopening of /r/democratiauniversalis, a debate thread on which nation to choose will open. After sufficient time has passed, the choosing of the nation will begin.
 
-Note, the purpose of the debate thread is not to decide on which nation to play, but to let everyone get their opinions and their argument for why we should pick their choice of nation.
 
-After the debate thread closes, a poll which includes the top five nations mentioned during the debate will open. The vote will be conducted using the Alternative Vote (imagine a nation was simply a candidate in an election, and you’ve got the idea) which will stay open for two days, at which point the Ruler will count the votes and the nation will be decided upon.
 
-Once the nation has been chosen, another poll will open to decide whether to use the ‘Random New World’ option.
 
-The exact timing of the choosing of the nation may be changed at the moderation team’s discretion.
 
-SECTION 3: Open Second Games
 
-If and when the first game with the settings laid out in Sec. 1 of this Article is completed, a second game will simply be started. When that time comes, the people may want to change the settings to something more interesting than as laid out in this constitution. That is why, when it is to start a second game, after the nation is picked (process stays the same), all the settings, including advanced, will be open for debate and change, and the ability to add mods will be allowed.
 
-SECTION 4: Order of Initial Elections
 
-The first governmental body elected will be the ministers, whose debates will begin the day after the Ruler announces which nation is chosen.
 
-The day after ministerial election results are announced, the appointment process for the Supreme Court, General, or any other appointed positions will begin. This initial process is not to exceed one week.
 
-After all governmental positions are filled, the councilors, led by the Seneschal must draft a schedule for gameplay, completing a minimum of 7 in game years. (one week worth of gameplay in real time) per week.
 
-Also after the governmental positions are filled, the initial save for the game will be rolled and released to the council by the Ruler for them to propose initial session votes such as who to rival, ally, et cetera.
 
-It is the duty of the Seneschal to schedule all elections, including these. By the time council elections start, a schedule for elections should be available with dates, which could vary depending on other factors, listed.
 
 
-
-ARTICLE IX: RATIFICATION
 
-This constitution shall be enacted if a majority (½+1) of the Discord chat, ‘constitution’, agree to do so.
 
-Prior to the ratification of the whole Constitution, each article will be drafted and ratified separately through a similar (½+1) vote of present council members in the Discord chat, ‘constitution’.
 
-In order to give the people input into the constitution, for the first two weeks after the opening of the subreddit, critique and suggestions on how to improve the constitution may be submitted by any means, and if ⅔ Protectors agree that a change is necessary, it will be made.
+ARTICLE VII: The Military
 
+The job of the military is to ensure the security of the inhabitants of the Fort, it is the job of Urist McLimbcutter to watch over the Fort’s military.
+Section 1: Drafting and You
 
-We the undersigned hereby agree to support and uphold this Constitution to any and all extents,
+It is the responsibility of Urist McLimbcutter to create squads and assign dwarves to them.
+Any dwarf may be assigned to a squad and sent on a mission.
+Any dwarf assigned to a squad may veto this decision for any reason, however he may be brought to court and his veto annulled.
 
-/u/Lanceparte, /u/MindstormerOne, /u/Atlanntis, /u/UncagedBeast, u/Sarlot_the_Great, /u/wow996, /u/kvm1999, /u/SevinSulivin, /u/buttlickerface
+Dwarves killed in action are responsibility of Urist McLimbcutter and strategic decisions who cost the lives of dwarves may be grounds for recall and/or punishment from the Court.
 
-Paramount thanks to the dutiful drafters of the /r/democraciv Constitution for inspiring our idea and Constitution, as well as /u/Binbar for advising the construction of this document with a great degree of care. Great minds contribute great ideas, and our Constitution has been touched by many.
+Section 2: Martial Law
 
+Urist McLimbcutter has the choice to declare Martial Law, in circumstances where the fate of the fort is in check, using a snap vote.
+During Martial Law dwarves are not allowed to veto Urist McLimbcutter’s decision to be assigned to a squad.
+During Martial Law dwarves lose control of their dwarf’s labors.
 
+Martial Law ends when Urist McLimbcutter designs it as over or if a vote is held and a majority decides it should be over.
 
+Urist McLimbcutter may not be brought to trial during an active Martial Law, although he may be recalled just as normal.
+Urist McLimbcutter is still responsible for the death of dwarves or damage done to the Fort or it’s belongings, tough it is advised that if he is brought to Court after Martial Law is over, it should be a consideration that a dire threat to the fort was happening. Bad or politically motivated decisions should still be faced with the utmost severity.
 
-
-
-
-
-
-
-
-
-
-
-
-ARTICLE X: SUBJECT GOVERNMENTS
-
-SECTION 1: Creation of a Subject Government
-
-The Subject Executive of a vassal, march or client state may, with approval from the Ruler, establish a parallel government for the running of their nation. The Subject Executive must draft the initial laws of the government for the Ruler to approve.
-
-The Ruler reserves the right to dissolve the Subject Government if approved in a Session Vote.
-
-SECTION 2: Laws of a Subject Government
-
-A Subject Government's laws are only binding in the context of their nation, and any subject nations they have. They cannot control any actions taken by the parent government or other subject nations of the parent nation.
-
-The Subject Government’s laws may appoint its Subject Executive.
-
-By creating a Subject Government the Subject Executive agrees to abide by all of it’s laws. The Subject Executive does not have the power to dissolve the Subject Government.
-
-The constitution and the legislature of the parent government are still binding in the subject nation.
-
-SECTION 3: Restrictions of a Subject Government
-
-The subject nation may only have a single Subject Executive at any time. Only this person can play the nation in-game.
-
-The subject government must stream their in-game activities if the government is formed. This is to ensure that their actions could be shown to their entire government.
-
-The Dual Mandate restriction applies across governments.
-
-While the Subject Government may establish its own judiciary system, the High Court of the parent government is the highest court across all subject nations and can overturn their decisions.
-ARTICLE XI: PROXIES
-
-SECTION 1: Preamble
-
-This Article defines three distinct types of Proxies that can be appointed. The Ruler and Lord Protector have no proxies, for the Lord Protector is already a special proxy for the Ruler.
-The holder of any elected or appointed office may appoint a Proxy to fulfil their duties while they are unable to. Proxies serve at the pleasure of the Minister. Ministers may appoint, reappoint and dismiss their proxies at will.
-
-When appointing a Proxy, the Minister is ultimately responsible for ensuring their Proxy complies with both the constitution and legislature.
-
-While a Minister can appoint multiple Proxies, only one person may ever be playing on behalf of that Minister during a session at any point in time.
-
-Ministers cannot appoint another Minister, or another Minister’s Proxy, as their Proxy.
-This does not apply if a Minister has to leave mid-session, in order to prevent delays.
-
-SECTION 2: Session Proxies
-
-A Session Proxy is a proxy that is allowed to play specific sessions on behalf of their Minister. The Minister must explicitly state which sessions they can play when appointing them.
-
-Each Minister may only appoint a single Session Proxy for any given session.
-
-SECTION 3: Provisional Proxies
-
-A Provisional Proxy is a long-term “back up” proxy. Provisional Proxies are allowed to play on behalf of their Minister in any session in which neither the Minister nor a Session Proxy for that Minister is present.
-
-If a Minister resigns mid-term, a Provisional Proxy is expected to perform the duties of the Minister until the Minister is legally replaced.
-
-
-
-
-SECTION 3: Delegates
-
-A Minister may delegate any of their powers or responsibilities to anybody they choose to, provided they accept. This should mainly be used for out-of-game powers, as any delegates would not be able to play any session along with the Minister.
